@@ -1,0 +1,4 @@
+import type {ContinueItem,WatchItem} from "../types/media";
+const read=<T,>(key:string,fallback:T):T=>{try{const v=localStorage.getItem(`movieku:${key}`);return v?JSON.parse(v) as T:fallback}catch{return fallback}};
+const write=(key:string,value:unknown)=>{try{localStorage.setItem(`movieku:${key}`,JSON.stringify(value))}catch{/* Storage may be blocked or full. */}};
+export const storage={getWatchlist:()=>read<WatchItem[]>("watchlist",[]),setWatchlist:(v:WatchItem[])=>write("watchlist",v),getSettings:()=>read<Record<string,unknown>>("settings",{theme:"dark",accent:"#ff5a4e",autoplay:false,language:"id-ID",hideAdult:false}),setSettings:(v:Record<string,unknown>)=>write("settings",v),getHistory:()=>read<string[]>("search-history",[]),setHistory:(v:string[])=>write("search-history",v),getContinue:()=>read<ContinueItem[]>("continue",[]),setContinue:(v:ContinueItem[])=>write("continue",v)};

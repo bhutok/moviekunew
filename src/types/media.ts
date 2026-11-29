@@ -1,0 +1,5 @@
+export type MediaType = "movie" | "tv";
+export interface Media { id:string|number; title?:string; name?:string; overview:string; poster_path:string|null; backdrop_path:string|null; vote_average:number; release_date?:string; first_air_date?:string; media_type?:MediaType; genre_ids?:number[]; popularity?:number; }
+export interface MediaDetails extends Media { runtime?:number; episode_run_time?:number[]; genres?:{id:string|number;name:string}[]; tagline?:string; status?:string; number_of_seasons?:number; seasons?:{id:string|number;name:string;season_number:number;episode_count:number;poster_path:string|null}[]; credits?:{cast:{id:string|number;name:string;character:string;profile_path:string|null}[]}; videos?:{results:{key:string;site:string;type:string;name:string}[]}; similar?:{results:Media[]}; recommendations?:{results:Media[]}; }
+export interface WatchItem { id:string|number; mediaType:MediaType; title:string; poster:string|null; backdrop:string|null; addedAt:number; }
+export interface ContinueItem extends WatchItem { progress:number; duration:number; updatedAt:number; }

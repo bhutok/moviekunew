@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a1f"/>
+      <stop offset="1" stop-color="#0d0d10"/>
+    </linearGradient>
+    <linearGradient id="stripe1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff7a6e"/>
+      <stop offset="1" stop-color="#ff5a4e"/>
+    </linearGradient>
+    <linearGradient id="stripe2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a4e"/>
+      <stop offset="1" stop-color="#d93f35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="200" fill="url(#bg)"/>
+
+  <!--
+    Konsep: dua strip film vertikal yang membentuk huruf M
+    Strip kiri: solid accent, miring sedikit
+    Strip kanan: sama, simetris
+    Tengah: celah + peak seperti puncak M
+  -->
+
+  <!-- Strip kiri luar -->
+  <rect x="192" y="248" width="120" height="528" rx="24" fill="url(#stripe1)"/>
+
+  <!-- Strip kiri dalam (miring ke puncak M) -->
+  <polygon
+    points="312,248 432,248 352,512 432,776 312,776"
+    fill="url(#stripe1)"
+  />
+
+  <!-- Strip kanan dalam (simetris) -->
+  <polygon
+    points="712,248 592,248 672,512 592,776 712,776"
+    fill="url(#stripe2)"
+  />
+
+  <!-- Strip kanan luar -->
+  <rect x="712" y="248" width="120" height="528" rx="24" fill="url(#stripe2)"/>
+
+  <!-- Lubang dekoratif film (sprocket holes) di strip kiri luar -->
+  <rect x="216" y="288" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="216" y="368" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="216" y="448" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="216" y="528" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="216" y="608" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="216" y="688" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+
+  <!-- Lubang dekoratif di strip kanan luar -->
+  <rect x="736" y="288" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="736" y="368" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="736" y="448" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="736" y="528" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="736" y="608" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+  <rect x="736" y="688" width="72" height="40" rx="8" fill="#0d0d10" opacity="0.7"/>
+</svg>
