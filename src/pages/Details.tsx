@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, Play, Star, Bookmark } from "lucide-react";
-import { getMeta } from "../services/catalog";
+import { getMeta, type CatalogItem } from "../services/catalog";
 import type { WatchItem } from "../types/media";
 import { useLocalStorage } from "../hooks/useLocalStorage";
 export default function Details(){
